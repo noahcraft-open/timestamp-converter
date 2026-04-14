@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://timestamp-converter.vercel.app/sitemap.xml
